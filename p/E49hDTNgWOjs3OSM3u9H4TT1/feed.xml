@@ -21,7 +21,26 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sat, 26 Dec 2026 09:50:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:05:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP03《怎样解题》：今晚讲透 C 语言循环，少赶一章其实更赚</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep03</guid>
+      <pubDate>Sat, 26 Dec 2026 17:04:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep03.mp3" length="5236220" type="audio/mpeg"/>
+      <itunes:duration>11:14</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[
+原书：乔治·波利亚《怎样解题》（How to Solve It）。今晚六点是第 8 次 C 语言课，备课备注写着「三个循环综合例讲透，新章顺延，记得带纸面练习」。本期由林晚（Sulafat）和陈默（Charon）用波利亚的四步框架与「三层阶梯提示」，聊透怎么帮初学者摆脱死记语法，靠纸面变量表和最后 5 分钟复盘建立解题手感；也顺带串到招生录取数据分析、每晚九点半的英语打卡，以及陪儿子准备 2028 年加拿大林业硕士申请的心法。
+
+时间轴：
+00:00 – 06:10 《怎样解题》的由来 · 四步框架 · 理解问题三问与纸面变量表 · 从特例引出循环 ·「新章顺延」的底气
+06:10 – 11:14 三层阶梯提示 · 三个例题的小坡度设计 · 最后 5 分钟复盘两问 · 三条防踩坑提醒
+      ]]></description>
+    </item>
 
     <item>
       <title>EP02｜《美股期权入门》：哪怕只买正股，也值得学懂期权</title>
