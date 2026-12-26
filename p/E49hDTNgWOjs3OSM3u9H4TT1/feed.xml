@@ -21,7 +21,27 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sat, 26 Dec 2026 17:05:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:55:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP04 · 《返璞归真》：周日早晨的逻辑与清醒</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep04</guid>
+      <pubDate>Sat, 26 Dec 2026 22:55:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep04.mp3" length="9236684" type="audio/mpeg"/>
+      <itunes:duration>19:30</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[
+原书：C.S.路易斯《返璞归真》（Mere Christianity），源自二战期间 BBC 广播讲稿。本期由林晚（Sulafat）和陈默（Charon）聊这本书：从日常的“公平感”与道德律切入，谈高校招生的公平底线、四枢德与竞争性骄傲（AI 与美股情绪），以及把爱当成选择、陪孩子准备 2028 年加拿大林业硕士申请和日常习惯升级。结尾附 3 条阅读提醒与周日早晨反思问题。
+
+时间轴：
+00:00 – 07:21 BBC 广播稿的由来 ·“大厅”的比喻 · 第一卷：每个人心里那把公平之尺
+07:21 – 13:53 三难推理与不含糊的判断 · 招生公平底线 · 四枢德 · 竞争性骄傲与 AI、美股情绪
+13:53 – 19:30 宽恕与爱是意志的选择 · 陪孩子准备 2028 加拿大林业申请 · 路易斯的“宫殿”比喻与习惯升级 · 3 条阅读提醒 · 周日早晨反思问题
+      ]]></description>
+    </item>
 
     <item>
       <title>EP03《怎样解题》：今晚讲透 C 语言循环，少赶一章其实更赚</title>
