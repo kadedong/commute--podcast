@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Terry 的通勤播客</title>
+    <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
+    <atom:link href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-CN</language>
+    <description>每天上下班和午休路上的双人对话播客（林晚 + 陈默），每期拆解一本书或一个实用主题，结合工作、信仰、AI 与美股市场。</description>
+    <itunes:author>juno · 林晚 &amp; 陈默</itunes:author>
+    <itunes:summary>每天上下班和午休路上的双人对话播客（林晚 + 陈默），每期拆解一本书或一个实用主题，结合工作、信仰、AI 与美股市场。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+    <image>
+      <url>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg</url>
+      <title>Terry 的通勤播客</title>
+      <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
+    </image>
+    <itunes:category text="Education"/>
+    <lastBuildDate>Sat, 26 Dec 2026 09:50:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP02｜《美股期权入门》：哪怕只买正股，也值得学懂期权</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep02</guid>
+      <pubDate>Sat, 26 Dec 2026 07:51:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep02.mp3" length="7477100" type="audio/mpeg"/>
+      <itunes:duration>15:39</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[
+来源：@WiseInvest513 期权入门长帖与图解。本期由林晚（Sulafat）和陈默（Charon）用通俗对话讲清期权的本质、NVDA Sell Put 算账、财报前后的 IV Crush、6 个核心期权链指标（IV、Expected Move、OI、Put/Call Ratio、Skew、GEX），以及 4 种常见策略与零成本观察练习。
+
+时间轴：
+00:00 – 05:58 期权是华尔街的保险市场 · Call / Put 与 NVDA Sell Put 算账
+05:58 – 11:35 财报 IV Crush · 机构大单误读 · 6 个期权链指标
+11:35 – 15:39 4 种常见策略 · 零成本财报观察练习与推荐资料
+      ]]></description>
+    </item>
+
+    <item>
+      <title>EP01｜《工作的意义》：在低掌声、高责任的工作里找到平静与力量</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep01</guid>
+      <pubDate>Fri, 25 Dec 2026 15:11:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep01.mp3" length="8248196" type="audio/mpeg"/>
+      <itunes:duration>17:34</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[
+原书：Timothy Keller &amp; Katherine Leary Alsdorf《Every Good Endeavor（工作的意义）》。本期由林晚（Sulafat）和陈默（Charon）结合高校招生工作、AI 与美股时代的变化，以及陪伴孩子准备 2028 年加拿大林业硕士申请等日常，聊聊工作、呼召与安息。
+
+时间轴：
+00:00 – 06:21 圣诞与生日开场 · 书的由来 · 工作是呼召与服侍
+06:21 – 11:58 招生工作的公平与低掌声 · 不把工作当偶像 · AI 时代人的判断力
+11:58 – 17:34 安息与家庭节奏 · 英语打卡与跑步 · 阅读提醒与收尾问题
+      ]]></description>
+    </item>
+  </channel>
+</rss>
