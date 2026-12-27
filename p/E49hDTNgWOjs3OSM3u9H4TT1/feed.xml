@@ -21,7 +21,21 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sun, 27 Dec 2026 12:31:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:02:18 +0800</lastBuildDate>
+
+    <item>
+      <title>EP06 · 芯片战争：看懂 AI 算力周期与全球供应链地图</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep06</guid>
+      <pubDate>Sun, 27 Dec 2026 22:02:18 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep06.mp3" length="5766692" type="audio/mpeg" />
+      <itunes:duration>11:52</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[林晚（Sulafat）与陈默（Charon）对谈，借克里斯·米勒《芯片战争》（Chip War）补全待录选题「AI 算力周期与普通人的判断力」：从硅谷早期与阿波罗计划讲到 EDA、ASML EUV、台积电分工地图，聊清历史上的存储芯片周期与出口管制博弈，衔接 NVDA / AMD / 开源推理框架（vLLM、llama.cpp）及上周 EP05 思维陷阱，并落回到 C 语言教学与大儿子 2028 加拿大林业申请的底层护城河。]]></description>
+    </item>
 
     <item>
       <title>EP05 · 不确定状况下的判断：拆解 20 个思维陷阱</title>
