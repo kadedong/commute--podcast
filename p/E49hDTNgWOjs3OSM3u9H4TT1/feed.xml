@@ -21,7 +21,35 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sun, 27 Dec 2026 22:02:18 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:06:00 +0800</lastBuildDate>
+
+    <item>
+      <title>EP08｜黑客与画家：从 NVIDIA Nanolize 和 llama.cpp 看 2027 年技术浪潮</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep08</guid>
+      <pubDate>Mon, 28 Dec 2026 15:06:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep08.mp3" length="3791660" type="audio/mpeg"/>
+      <itunes:duration>08:01</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[结合保罗·格雷厄姆《黑客与画家》与最新开源新闻（NVIDIA Nanolize 五阶段测试防火墙降 45.3% token、llama.cpp b13733 BF16 激活、llamAmpere v0.9.4），串联 C 语言纸面变量表教学、@kadeliu1 市场短评与本地去 AI 味工具 lieflat-less-ai-tone。]]></description>
+    </item>
+
+    <item>
+      <title>EP07｜为何信神：在“九颗糖与一颗黄连”的时代，重新看信仰与确定性</title>
+      <guid isPermaLink="false">terry-commute-podcast-ep07</guid>
+      <pubDate>Mon, 28 Dec 2026 15:05:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep07.mp3" length="4762460" type="audio/mpeg"/>
+      <itunes:duration>10:05</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[结合提摩太·凯勒《为何信神》（The Reason for God）、12月28日纽约强东北风暴大风警告与美股跨年窗口，以及 Terry 昨天在 X 上关于“九颗糖与一颗黄连”的思考，聊理性、怀疑、局限感与「相信自己！相信上帝！」的平衡。]]></description>
+    </item>
 
     <item>
       <title>EP06 · 芯片战争：看懂 AI 算力周期与全球供应链地图</title>
