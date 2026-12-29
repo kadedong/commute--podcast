@@ -21,7 +21,21 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Mon, 28 Dec 2026 15:06:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:28:00 +0800</lastBuildDate>
+
+    <item>
+      <title><![CDATA[EP09｜《这个时代：平庸之恶》：AI 时代的「引力」、苦难崇拜与认知傲慢]]></title>
+      <guid isPermaLink="false">terry-commute-podcast-ep09</guid>
+      <pubDate>Tue, 29 Dec 2026 08:28:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep09.mp3" length="7545668" type="audio/mpeg"/>
+      <itunes:duration>15:56</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[基于 @Whispertgx（Whisper）2026-12-23 发布的 59 分钟长文《这个时代：平庸的人有其平庸之恶》：从三层平庸、1990/2010/2026 无知成本剧变、“高认知低执行”陷阱与社会“引力”，聊到大学招生与志愿选择、C 语言课堂保护好奇心、陪孩子走非传统规划，以及在 @kadeliu1 写美股/AI 短评时警惕“消费大 V 结论”与 AI 放大偏见。结尾留一句最轻的抵抗：“有点意思，咋弄的？”（林晚 Sulafat + 陈默 Charon）]]></description>
+    </item>
 
     <item>
       <title>EP08｜黑客与画家：从 NVIDIA Nanolize 和 llama.cpp 看 2027 年技术浪潮</title>
