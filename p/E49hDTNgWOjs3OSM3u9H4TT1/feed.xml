@@ -21,7 +21,35 @@
       <link>https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/</link>
     </image>
     <itunes:category text="Education"/>
-    <lastBuildDate>Tue, 29 Dec 2026 08:28:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:03:00 +0800</lastBuildDate>
+
+    <item>
+      <title><![CDATA[EP11 AI 时代普通人怎么抓住机会（下）：当人人都能写字，什么才真正值钱？]]></title>
+      <guid isPermaLink="false">terry-commute-podcast-ep11</guid>
+      <pubDate>Wed, 30 Dec 2026 09:03:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep11.mp3" length="3963140" type="audio/mpeg"/>
+      <itunes:duration>08:25</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[「AI 时代普通人怎么抓住机会」两期连播下篇：林晚（Sulafat）与陈默（Charon）综合保罗·格雷厄姆《写与不写》（Writes and Write-Nots，2024）与《超线性回报》（Superlinear Returns，2023），聊“写作即思考”的脑力健身房、直接复利与间接复利，以及普通人如何从“平庸但刚需”的一线缝隙、品味判断与多开几枪接住运气，搭建适合自己当前处境的小复利；顺带呼应 EP09 的平庸之恶、Terry 的英语打卡和 X 双语市场短评。]]></description>
+    </item>
+
+    <item>
+      <title><![CDATA[EP10 AI 时代普通人怎么抓住机会（上）：在锯齿状前沿骑上思维摩托]]></title>
+      <guid isPermaLink="false">terry-commute-podcast-ep10</guid>
+      <pubDate>Wed, 30 Dec 2026 09:03:00 +0800</pubDate>
+      <enclosure url="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/ep10.mp3" length="4753124" type="audio/mpeg"/>
+      <itunes:duration>10:04</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kadedong.github.io/commute--podcast/p/E49hDTNgWOjs3OSM3u9H4TT1/cover.jpg"/>
+      <description><![CDATA[「AI 时代普通人怎么抓住机会」两期连播上篇：林晚（Sulafat）与陈默（Charon）综合沃顿教授伊桑·莫利克《共同智能》（Co-Intelligence）与纳瓦尔《思维的摩托车》（A Motorcycle for the Mind，2026），结合 MiniCPM-o 5.5、Marlin-4B 与 Google Gemini 代码失窃新闻，拆解 AI 的“锯齿状前沿”、防止大模型拍马屁的三个动作（从真事下手、同事/老师/教练三种角色、保留自己签字的关口），以及如何把 AI 当同事、老师和教练真正用起来。]]></description>
+    </item>
 
     <item>
       <title><![CDATA[EP09｜《这个时代：平庸之恶》：AI 时代的「引力」、苦难崇拜与认知傲慢]]></title>
